@@ -1,0 +1,24 @@
+fileFormatVersion: 2
+guid: 1506e1bd7b85bd948a4efb4bfef9eb78
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - settingsPanel: {instanceID: 0}
+  - gameOverPanel: {instanceID: 0}
+  - buttonSprite: {instanceID: 0}
+  - gearIconSprite: {fileID: 21300000, guid: 6ee1c71fff9c432479371a33e20de30c, type: 3}
+  - settingsButton: {instanceID: 0}
+  - closeButton: {instanceID: 0}
+  - restartButton: {instanceID: 0}
+  - mainMenuButton: {instanceID: 0}
+  - soundButton: {instanceID: 0}
+  - soundButtonText: {instanceID: 0}
+  - comboTextPrefab: {instanceID: 0}
+  - effectContainer: {instanceID: 0}
+  - audioManager: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

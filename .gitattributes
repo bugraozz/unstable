@@ -1,0 +1,7 @@
+# Auto normalize line endings
+* text=auto
+
+# Treat Unity text assets as mergeable text
+*.unity text merge=union
+*.prefab text merge=union
+*.asset text merge=union

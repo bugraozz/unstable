@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 2a2353cc3b655784e918530c199b12bc
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - classicButton: {instanceID: 0}
+  - balanceButton: {instanceID: 0}
+  - soundButton: {instanceID: 0}
+  - backgroundSprite: {instanceID: 0}
+  - roundedSprite: {instanceID: 0}
+  - settingsButtonSprite: {instanceID: 0}
+  - settingsIconSprite: {fileID: 21300000, guid: 6ee1c71fff9c432479371a33e20de30c, type: 3}
+  - buttonFont: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0e82992553aa9a4ebe7aba5ec8c9960, type: 3}
+  m_Name: RedCubeType
+  m_EditorClassIdentifier: Assembly-CSharp::BlockType
+  prefab: {fileID: 3412334067290828217, guid: b1fa83ec4b159514ab8c8f9429168a45, type: 3}
+  damageReceiver: 1
+  damageDealer: 1
+  creator: 0
+  blockTypesCanDamageThisBlock: []
+  health: 100
+  damage: 100
+  blockTypesThisBlockCanCreate: []
+  blockBlastEffect: {fileID: 0}
+  creationThresholds: 
+  sprites:
+  - {fileID: 133982719826790466, guid: 715535b53780cbe4f815d4a9c0dc8cf6, type: 3}
+  blastSFX: {fileID: 0}
+  blockColor: {r: 0.9811321, g: 0.08280625, b: 0.06016379, a: 1}
+  id: red_cube
